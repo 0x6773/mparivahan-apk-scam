@@ -1,0 +1,59 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android)
+SHA-256-Digest-Manifest: yYG7eCct3WYJnAGHCHtdd2kUaOwQDQoAetGATIUcmtk=
+X-Android-APK-Signed: 2
+
+Name: /AndroidManifest.xml///.webp
+SHA-256-Digest: VGeD1c6VChCaYgPa/gB8PXjG9hcAFQi0rWyMF6dM7WA=
+
+Name: /classes.dex/\\\\\\.webp
+SHA-256-Digest: UKGamw9hSj/k/016ZLEZhAB5TuloGujB/IY1iQ9dkPg=
+
+Name: /resources.arsc/////.webp
+SHA-256-Digest: lUkkAoCL4l4FpydAWYDaMgvSWfQrppXhLzJdk32b97A=
+
+Name: AndroidManifest.xml
+SHA-256-Digest: Spzb8CilmSocP6ku7WTSJmq9tW6JJYLzVfY0wZPVUUo=
+
+Name: AndroidManifest.xml/..png
+SHA-256-Digest: 0W/AsjS9UEXAKpIUjaBcARz413+ZP9Ri4C58+iLu+ww=
+
+Name: META-INF/ .webp
+SHA-256-Digest: xPdyGHj2vrCwU8DWGKsWW8Muc6jP6qh8LcWp4Z6DXbE=
+
+Name: assets/header.jpg
+SHA-256-Digest: U2oI6enqQbAPwvOT+6nA+PMQW6+cia9q/fv6nLojRaQ=
+
+Name: assets/nvcgehin
+SHA-256-Digest: ICzN41d9G+fKs6IfZgGHKTTlSZJMhH96I6qlc5gIavY=
+
+Name: assets/yrtefh.jpg
+SHA-256-Digest: H4HMIPX5gl+7QcB/EV/RMhE79lbxzLoLfZlrGkzZkEA=
+
+Name: classes.dex
+SHA-256-Digest: hXRwOxs/XiNVfFzZUOB4g+DAJzWnKYqix3kyhP3n+rQ=
+
+Name: classes.dex/\\\\.png
+SHA-256-Digest: 1rdsppz2eaSNwbCwoo9agMLZO8NNc8i0NAUlVINiWjA=
+
+Name: kotlin-tooling-metadata.json
+SHA-256-Digest: t6Od3KrJRRGjVECZGOCH+1rP/5CXXCrC60O6bJdwdz0=
+
+Name: kotlin/\\/.png
+SHA-256-Digest: dgtddPXJvFZpchHszSzZGRT81pFHGtB6eniX0w88Oi4=
+
+Name: kotlin/annotation/  .png
+SHA-256-Digest: Oh8CrVGaJTEZKk1fEtASutqoCwMpwH6JDr6QPaIO94I=
+
+Name: kotlin/collections/classes.dex.webp
+SHA-256-Digest: /cRZ7rVJXECgl4XfLq/3njzbPucRffDKhXWOu0TW2Z8=
+
+Name: lib/arm64-v8a/libhhcbcu.so
+SHA-256-Digest: CffxxEvtFQuZn2H+ZAjocMnVTy/NEeggom9G8l+1vjI=
+
+Name: resources.arsc
+SHA-256-Digest: e+FULhelUKX+D7O+wxssMOFiIXpTN1OUQxWi6rcSR+8=
+
+Name: resources.arsc////.png
+SHA-256-Digest: c0bqzNXMSwbTc8jeqTmYp7e0eI3iNsqNiUovV4AwUn8=
+
