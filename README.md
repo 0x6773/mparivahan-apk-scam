@@ -10,6 +10,10 @@ Static analysis of a malicious Android APK (`Mparivahan.apk`) circulating on Wha
 
 The legitimate mParivahan app (`in.gov.mparivahan`) is an official government app for accessing vehicle registration details, driving licences, and e-challans. This fake version exploits that trust to trick Indian users into installing malware distributed through WhatsApp forward chains.
 
+The scam begins with a WhatsApp message impersonating the "Traffic Enforcement Department", claiming a traffic violation (overspeeding) has been recorded against the recipient's vehicle and directing them to download `Mparivahan.apk` to view evidence and pay the challan:
+
+![WhatsApp scam message distributing the fake mParivahan APK](./message.png)
+
 ---
 
 ## What This Repo Contains
